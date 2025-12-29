@@ -1,0 +1,1 @@
+/home/intan/dev2_ws/src/autobot_ros2/build/autobot_ros2/ament_cmake_core/autobot_ros2Config-version.cmake
