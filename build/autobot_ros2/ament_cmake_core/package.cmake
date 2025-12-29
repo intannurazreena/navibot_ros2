@@ -1,6 +1,6 @@
 set(_AMENT_PACKAGE_NAME "autobot_ros2")
 set(autobot_ros2_VERSION "0.0.0")
-set(autobot_ros2_MAINTAINER "Josh Newans <my_email@email.com>")
+set(autobot_ros2_MAINTAINER "Intan Nur Azreena <azreena.jamaluddin@email.com>")
 set(autobot_ros2_BUILD_DEPENDS )
 set(autobot_ros2_BUILDTOOL_DEPENDS "ament_cmake")
 set(autobot_ros2_BUILD_EXPORT_DEPENDS )

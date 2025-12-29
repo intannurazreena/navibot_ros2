@@ -89,7 +89,7 @@
       <elevation>0</elevation>
       <heading_deg>0</heading_deg>
     </spherical_coordinates>
-    <model name='my_bot'>
+    <model name='navibot_ros2'>
       <link name='base_link'>
         <inertial>
           <pose>-0.067475 0 0.081098 0 -0 0</pose>
@@ -984,7 +984,7 @@
           <wrench>0 0 0 0 -0 0</wrench>
         </link>
       </model>
-      <model name='my_bot'>
+      <model name='navibot_ros2'>
         <pose>0.401101 -1.77235 0.032998 -1.3e-05 1.4e-05 -1.08939</pose>
         <scale>1 1 1</scale>
         <link name='base_link'>
